@@ -1,0 +1,28 @@
+# Maven / Java
+backend/target/
+*.jar
+*.war
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+
+# Môi trường / Secrets
+.env
+*.log
+
+# IDEs (VSCode, IntelliJ, Eclipse)
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS Windows / Mac
+.DS_Store
+Thumbs.db

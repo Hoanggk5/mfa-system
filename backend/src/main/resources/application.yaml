@@ -1,0 +1,43 @@
+spring:
+  application:
+    name: backend
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/mfadb?useSSL=false&serverTimezone=Asia/Ho_Chi_Minh
+    username: root
+    password: "hoang2005"
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: hoanngg2005@gmail.com
+    password: "ikavhrkrbftczcnj"
+    properties:
+      mail.smtp.auth: true
+      mail.smtp.starttls.enable: true
+
+server:
+  port: 8080
+  address: 0.0.0.0
+
+ai:
+  engine:
+    url: http://localhost:5000
+
+jwt:
+  secret: "3cfa76ef14937c1c0ea519f8fc057a80fcd04a7420f8e8bcd0a75678120b0805c87f2fa8b5d3c8c7ef3bfa4b1b3b2c1d0e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0"
+  expiration: 86400000
+
+risk:
+  threshold: 0.65
